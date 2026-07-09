@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hi there, 👋 I'm Sabarno Chakraborty 👋
 
-<!--
-**MAXONIXMAX/MAXONIXMAX** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Data Analyst | Python | SQL | Tableau | Power BI
 
-Here are some ideas to get you started:
+I'm passionate about transforming raw data into meaningful business insights through analytics, visualization, and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- Python
+- SQL
+- Excel
+- Tableau
+- Power BI
+- Machine Learning
+- Data Visualization
+
+### Featured Projects
+- Customer Churn Prediction (Logistic Regression)
+- British Airways Customer Booking Prediction
+- Tata Data Visualization
+- Data Analytics Portfolio
+
+### Certifications
+- Google Data Analytics Professional Certificate ( Ongoing Currently )
+- British Airways Data Science Job Simulation
+- Tata Data Visualization Job Simulation
+
+### Connect with me
+- LinkedIn: https://www.linkedin.com/in/sabarnochakraborty
+- GitHub: https://github.com/MAXONIXMAX
+
