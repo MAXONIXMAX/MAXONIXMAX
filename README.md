@@ -1,6 +1,7 @@
 ## Hi there, 👋 I'm Sabarno Chakraborty 👋
 
-## Aspiring Data Analyst | Python | SQL | Tableau | Power BI
+**Data analyst in training** | Python · SQL · Tableau · Power BI | Kolkata, India
+
 
 I'm passionate about transforming raw data into meaningful business insights through analytics, visualization, and machine learning.
 
